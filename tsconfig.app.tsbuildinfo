@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/api/pokeapi.ts","./src/api/types.ts","./src/components/Hero.tsx","./src/components/Navbar.tsx","./src/components/PokemonCard.tsx","./src/components/PokemonModal.tsx","./src/pages/About.tsx","./src/pages/PokeSongs.tsx","./src/pages/Pokedex.tsx","./src/utils/capitalize.ts","./src/utils/typeColors.ts"],"version":"5.9.3"}
