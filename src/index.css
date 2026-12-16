@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-200 font-pokedex text-slate-900;
+}
+
+.image-render-pixelated {
+  image-rendering: pixelated;
+}
