@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import {Http, Headers} from "@angular/http";
-import {Pokemon} from "../api/Pokemon";
+import {Pokemon} from "../api/pokemon";
 import {Observable} from "rxjs";
 import {PokedexService} from "../api/pokedex.service";
 
