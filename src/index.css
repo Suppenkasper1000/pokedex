@@ -9,3 +9,24 @@ body {
 .image-render-pixelated {
   image-rendering: pixelated;
 }
+
+@keyframes battle-lunge-player {
+  50% { transform: translate(24px, -12px); }
+}
+@keyframes battle-lunge-foe {
+  50% { transform: translate(-24px, 12px); }
+}
+@keyframes battle-hit {
+  0%, 40%, 80% { opacity: 1; }
+  20%, 60% { opacity: 0.15; }
+}
+
+.battle-lunge-player {
+  animation: battle-lunge-player 0.35s ease-in-out;
+}
+.battle-lunge-foe {
+  animation: battle-lunge-foe 0.35s ease-in-out;
+}
+.battle-hit {
+  animation: battle-hit 0.6s steps(1, end);
+}
