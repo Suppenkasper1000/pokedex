@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import Pokedex from './pages/Pokedex';
 import About from './pages/About';
 import PokeSongs from './pages/PokeSongs';
+import Battle from './pages/Battle';
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
         <Route path="/" element={<Pokedex />} />
         <Route path="/about" element={<About />} />
         <Route path="/pokesongs" element={<PokeSongs />} />
+        <Route path="/battle" element={<Battle />} />
       </Routes>
       <footer className="fixed bottom-0 inset-x-0 bg-slate-300 px-3 py-1 text-sm">
         All rights reserved by Prof. Oak

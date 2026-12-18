@@ -15,6 +15,11 @@ export default function Navbar() {
           </NavLink>
         </li>
         <li>
+          <NavLink to="/battle" className={linkClass}>
+            Battle
+          </NavLink>
+        </li>
+        <li>
           <NavLink to="/about" className={linkClass}>
             About
           </NavLink>
